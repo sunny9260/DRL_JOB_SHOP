@@ -136,10 +136,10 @@ Pinedo, Scheduling: Theory, Algorithms, and Systems
 OpenAI Gym Documentation
 
 👨‍🎓 Author
-
-Satya Baliyan
+# Sunny Choubey
 Final Year Student – Computer Science / AI & ML
-Sunny Choubey
+------------------------------------------------
+# Satya Baliyan
 Final Year Student – Computer Science / AI & ML
 
 📜 License
