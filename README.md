@@ -1,4 +1,4 @@
-🧠 Job Shop Scheduling using Deep Reinforcement Learning
+## 🧠 Job Shop Scheduling using Deep Reinforcement Learning
 
 Final Year Project
 
